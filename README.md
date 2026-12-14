@@ -1,6 +1,7 @@
 ---
 this_file: README.md
 ---
+
 # URW Core 35 Fonts
 
 This repository contains 35 URW font styles in 11 families.
@@ -15,29 +16,29 @@ The files have not been rebuilt here. Old versions are no longer included.
 
 Each style has these files:
 
-| Files | Format |
-|---|---|
-| `.otf` | OpenType with CFF outlines |
-| `.ttf` | OpenType with TrueType outlines |
+| Files            | Format                                   |
+| ---------------- | ---------------------------------------- |
+| `.otf`           | OpenType with CFF outlines               |
+| `.ttf`           | OpenType with TrueType outlines          |
 | `.t1` and `.afm` | Type 1 font program and its font metrics |
 
 Select the format that your application supports.
 Use each Type 1 font with its matching AFM file.
 Python is necessary only for the checks below, not for font use.
 
-| URW family | PostScript counterpart | Styles |
-|---|---|---|
-| NimbusSans | Helvetica | Regular, Italic, Bold, Bold Italic |
-| NimbusSansNarrow | Helvetica Narrow | Regular, Oblique, Bold, Bold Oblique |
-| NimbusRoman | Times | Regular, Italic, Bold, Bold Italic |
-| NimbusMonoPS | Courier | Regular, Italic, Bold, Bold Italic |
-| URWGothic | ITC Avant Garde Gothic | Book, Book Oblique, Demi, Demi Oblique |
-| URWBookman | ITC Bookman | Light, Light Italic, Demi, Demi Italic |
-| P052 | Palatino | Roman, Italic, Bold, Bold Italic |
-| C059 | Century Schoolbook | Roman, Italic, Bold, Bold Italic |
-| StandardSymbolsPS | Symbol | Regular |
-| D050000L | Dingbats | Regular |
-| Z003 | ITC Zapf Chancery | Medium Italic |
+| URW family        | PostScript counterpart | Styles                                 |
+| ----------------- | ---------------------- | -------------------------------------- |
+| NimbusSans        | Helvetica              | Regular, Italic, Bold, Bold Italic     |
+| NimbusSansNarrow  | Helvetica Narrow       | Regular, Oblique, Bold, Bold Oblique   |
+| NimbusRoman       | Times                  | Regular, Italic, Bold, Bold Italic     |
+| NimbusMonoPS      | Courier                | Regular, Italic, Bold, Bold Italic     |
+| URWGothic         | ITC Avant Garde Gothic | Book, Book Oblique, Demi, Demi Oblique |
+| URWBookman        | ITC Bookman            | Light, Light Italic, Demi, Demi Italic |
+| P052              | Palatino               | Roman, Italic, Bold, Bold Italic       |
+| C059              | Century Schoolbook     | Roman, Italic, Bold, Bold Italic       |
+| StandardSymbolsPS | Symbol                 | Regular                                |
+| D050000L          | Dingbats               | Regular                                |
+| Z003              | ITC Zapf Chancery      | Medium Italic                          |
 
 The counterpart column identifies the corresponding PostScript design.
 It does not give the installed name of the URW font.
@@ -63,10 +64,10 @@ Repository tags such as `v1.0.1` identify repository revisions, not font version
 
 If a document uses an old font name, select the replacement:
 
-| Old name | Replacement |
-|---|---|
-| `NimbusSans-Oblique` | `NimbusSans-Italic` |
-| `NimbusSans-BoldOblique` | `NimbusSans-BoldItalic` |
+| Old name                     | Replacement                    |
+| ---------------------------- | ------------------------------ |
+| `NimbusSans-Oblique`         | `NimbusSans-Italic`            |
+| `NimbusSans-BoldOblique`     | `NimbusSans-BoldItalic`        |
 | `NimbusSansNarrow-BdOblique` | `NimbusSansNarrow-BoldOblique` |
 
 The [changelog](CHANGELOG.md) contains the full history and correction details.

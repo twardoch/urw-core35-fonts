@@ -1,6 +1,7 @@
 ---
 this_file: docs/provenance.md
 ---
+
 # Font sources and licensing
 
 URW++ made the fonts. Artifex distributed the font files and later corrections.

@@ -1,6 +1,7 @@
 ---
 this_file: LICENSE.md
 ---
+
 # License information
 
 The fonts and related files are available under three alternative licenses.
